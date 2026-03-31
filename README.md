@@ -1,1 +1,6 @@
-# aux-sis313g1-i26-ROJAS_CORO_CRISTIAN_REYNALDO
+# \# ROJAS CORO CRISTIAN REYNALDO
+
+\*\*Sistemas De Informacion 1\*\*
+
+\*\*SIS313G1\*\*
+
